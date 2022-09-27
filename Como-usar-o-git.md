@@ -1,7 +1,7 @@
 # Para clonar o repositório:
 
 ```console
-git clone https://github.com/Ronneesley/quizestatistico
+git clone https://github.com/Ronneesley/showdoespigao
 ```
 
 # Para enviar os novos arquivos que criei ou modifiquei:
