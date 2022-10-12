@@ -14,14 +14,14 @@ git push
 
 Ele vai pedir o usuário e senha. A senha tem que ser gerada, nas configurações do GitHub:
 
+*Foto -> Settings -> Developer settings -> [Personal access tokens](https://github.com/settings/tokens)*
+
 # Como mudar o e-mail e o nome do usuário
 
-```
+```console
 git config --global user.name "Meu Nome"
 git config --global user.email meunome@gmail.com
 ```
-
-*Foto -> Settings -> Developer settings -> [Personal access tokens](https://github.com/settings/tokens)*
 
 # Sempre antes de fazer qualquer modificação:
 
